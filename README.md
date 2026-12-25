@@ -16,7 +16,7 @@ For **developing** this repository (TypeScript, skills, tests), see [CONTRIBUTIN
 ## Prerequisites
 
 - **[`gh`](https://cli.github.com/)** installed and authenticated (`gh auth login`) for the orgs/repos you touch.
-- **Node.js** and **pnpm** — versions in [`.node-version`](.node-version) and root [`package.json`](package.json) `engines` (currently Node `>=24.13.0`, pnpm `>=10.28.1`).
+- **Node.js** and **pnpm** — versions in [`.node-version`](.node-version) and root [`package.json`](package.json) `engines` (currently Node `>=24.13.0`, pnpm `>=10.34.10`).
 - **Optional:** [Claude Code](https://code.claude.com/) to invoke the skills under [`.claude/skills/`](.claude/skills/). Skills can also be followed manually with the same `gh` commands.
 
 Linting and formatting in this repo use [Trunk](https://trunk.io/) via project dependencies; you do not need a global Trunk install for the default contributor workflow.

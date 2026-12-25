@@ -1,7 +1,7 @@
 ---
 name: test-fix
 description: Run pnpm test from the repo root and fix failing tests or implementation until the suite passes. Use after edits, when CI is red on tests, or before opening a PR. Keywords: pnpm, test, vitest, unit tests, monorepo.
-compatibility: Requires Node >=24.13.0 and pnpm >=10.28.1 (see package.json engines). Tests use Vitest from the repo root (vitest.config.ts).
+compatibility: Requires Node >=24.13.0 and pnpm >=10.34.10 (see package.json engines). Tests use Vitest from the repo root (vitest.config.ts).
 ---
 
 # test-fix

@@ -1,7 +1,7 @@
 ---
 name: build-fix
 description: Run pnpm build from the repo root and fix compile or build errors until the workspace build passes. Use after edits, when CI is red on build, or before opening a PR. Keywords: pnpm, build, TypeScript, monorepo, workspace.
-compatibility: Requires Node >=24.13.0 and pnpm >=10.28.1 (see package.json engines). Build runs recursively across packages.
+compatibility: Requires Node >=24.13.0 and pnpm >=10.34.10 (see package.json engines). Build runs recursively across packages.
 ---
 
 # build-fix
