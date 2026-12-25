@@ -1,7 +1,7 @@
 ---
 name: lint-fix
 description: Run pnpm format then pnpm lint from the repo root and fix issues until both pass. Use after edits, when CI is red on lint/format, or before opening a PR. Keywords: pnpm, format, lint, trunk, monorepo, code style.
-compatibility: Requires Node >=24.13.0, pnpm >=10.28.1, and Trunk (see package.json engines and format/lint scripts).
+compatibility: Requires Node >=24.13.0, pnpm >=10.34.10, and Trunk (see package.json engines and format/lint scripts).
 ---
 
 # lint-fix
